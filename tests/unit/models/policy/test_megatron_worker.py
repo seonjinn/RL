@@ -4003,6 +4003,8 @@ def test_worker_initialization_preserves_only_restored_rng(
             "model_slices_context_parallel_inputs",
             "model_media_placeholder_token_id",
             "_reserved_http_server_port_for_rank",
+            "resolve_draft_speculator",
+            "_validate_draft_training_setup",
         )
     }
     runtime = MagicMock()
